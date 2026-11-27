@@ -11,6 +11,7 @@ description: >-
   to "explore our systems", "find what nobody has filed", "go wild", "sweep
   everything", or to run an open-ended review-and-fix pass across repos and clouds.
   Not for a single known bug or ticket.
+argument-hint: "[service=<name> depth=N] [orgs=|projects=|repos=|accounts=<list>] [focus=security|cost|reliability|all] [rounds=N] [max-agents=N] [report-only] [skip-board] [hosts=github,ado]"
 ---
 
 # System sweep
