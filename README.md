@@ -45,3 +45,7 @@ Long unattended runs work well with `/goal /system-sweep …` or a scheduled run
 - `references/security.md`: exploitation checks, security gate, secrets incidents, PR self-review, artifact handling
 - `references/brief-template.md`: the subagent brief
 - `references/environment.example.md`: template for your local, org-specific notes
+
+## License
+
+MIT. See [LICENSE](LICENSE).
