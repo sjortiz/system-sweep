@@ -1,4 +1,8 @@
-# system-sweep
+<p align="center">
+  <img src="assets/logo.svg" alt="system-sweep logo: a radar sweep over a service graph" width="160">
+</p>
+
+<h1 align="center">system-sweep</h1>
 
 A [Claude Code](https://claude.com/claude-code) skill that runs an **autonomous, multi-agent
 review-and-fix sweep** of your engineering estate. It looks at code hosts (GitHub and/or Azure DevOps),

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">system-sweep</title>
+  <desc id="desc">A radar sweep passing over a small graph of connected services, one of them flagged.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#16243a"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="128" y1="128" x2="228" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- badge -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="url(#bg)"/>
+
+  <!-- radar rings -->
+  <g fill="none" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="2">
+    <circle cx="128" cy="128" r="96"/>
+    <circle cx="128" cy="128" r="64"/>
+    <circle cx="128" cy="128" r="32"/>
+    <path d="M128 32v192M32 128h192" stroke-opacity="0.12"/>
+  </g>
+
+  <!-- sweep wedge -->
+  <path d="M128 128 L224 128 A96 96 0 0 0 196 60 Z" fill="url(#beam)"/>
+  <path d="M128 128 L196 60" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- service graph -->
+  <g stroke="#94a3b8" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round">
+    <path d="M128 128 L78 92"/>
+    <path d="M128 128 L86 178"/>
+    <path d="M128 128 L176 168"/>
+    <path d="M128 128 L172 96"/>
+    <path d="M78 92 L86 178" stroke-opacity="0.3"/>
+  </g>
+  <g>
+    <circle cx="78" cy="92" r="9" fill="#cbd5e1"/>
+    <circle cx="86" cy="178" r="9" fill="#cbd5e1"/>
+    <circle cx="176" cy="168" r="9" fill="#cbd5e1"/>
+    <!-- the finding: node caught by the beam -->
+    <circle cx="172" cy="96" r="17" fill="#f97316" fill-opacity="0.25"/>
+    <circle cx="172" cy="96" r="10" fill="#f97316"/>
+    <!-- center -->
+    <circle cx="128" cy="128" r="12" fill="#2dd4bf"/>
+    <circle cx="128" cy="128" r="5" fill="#0b1220"/>
+  </g>
+</svg>
